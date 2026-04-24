@@ -64,26 +64,25 @@ const Navbar = () => {
         
         {/* Native Anchor Tag for the PDF */}
         <a 
-          href="/resume.pdf" 
-          target="_blank" 
-          rel="noopener noreferrer"
-          style={resumeLinkStyle}
-          // Applying the brutalist hover effect manually since it isn't a NavLink
-          onMouseEnter={(e) => {
-            e.currentTarget.style.backgroundColor = 'var(--text-primary)';
-            e.currentTarget.style.color = 'var(--bg-primary)';
-            e.currentTarget.style.transform = 'translate(-4px, -4px)';
-            e.currentTarget.style.boxShadow = '4px 4px 0px var(--accent-teal)';
-          }}
-          onMouseLeave={(e) => {
-            e.currentTarget.style.backgroundColor = 'transparent';
-            e.currentTarget.style.color = 'var(--text-primary)';
-            e.currentTarget.style.transform = 'translate(0, 0)';
-            e.currentTarget.style.boxShadow = 'none';
-          }}
-        >
-          Resume
-        </a>
+  href={`${import.meta.env.BASE_URL}resume.pdf`} 
+  target="_blank" 
+  rel="noopener noreferrer"
+  style={resumeLinkStyle}
+  onMouseEnter={(e) => {
+    e.currentTarget.style.backgroundColor = 'var(--text-primary)';
+    e.currentTarget.style.color = 'var(--bg-primary)';
+    e.currentTarget.style.transform = 'translate(-4px, -4px)';
+    e.currentTarget.style.boxShadow = '4px 4px 0px var(--accent-teal)';
+  }}
+  onMouseLeave={(e) => {
+    e.currentTarget.style.backgroundColor = 'transparent';
+    e.currentTarget.style.color = 'var(--text-primary)';
+    e.currentTarget.style.transform = 'translate(0, 0)';
+    e.currentTarget.style.boxShadow = 'none';
+  }}
+>
+  Resume
+</a>
       </div>
 
     </nav>
