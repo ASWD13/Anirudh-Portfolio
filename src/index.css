@@ -1,0 +1,62 @@
+@import url('https://fonts.googleapis.com/css2?family=Inter:wght@400;700;900&family=Space+Mono:ital,wght@0,400;0,700;1,400&display=swap');
+
+:root {
+  --bg-primary: #F4F4F0;
+  --text-primary: #000000;
+  --accent-teal: #008080;
+  --border-thick: 3px solid #000000;
+  --border-thin: 1px solid #000000;
+}
+
+* {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+body {
+  background-color: var(--bg-primary);
+  color: var(--text-primary);
+  font-family: 'Space Mono', monospace; /* Default to monospace for that technical feel */
+  line-height: 1.6;
+  -webkit-font-smoothing: antialiased;
+}
+
+h1, h2, h3, h4, h5, h6 {
+  font-family: 'Inter', sans-serif;
+  text-transform: uppercase;
+  letter-spacing: -0.05em;
+  margin-bottom: 1rem;
+}
+
+a {
+  color: var(--text-primary);
+  text-decoration: none;
+  transition: all 0.2s ease-in-out;
+}
+
+/* Brutalist container utility */
+.brutal-container {
+  border: var(--border-thick);
+  background-color: var(--bg-primary);
+  padding: 2rem;
+}
+
+/* Brutalist button/link utility */
+.brutal-btn {
+  display: inline-block;
+  padding: 0.75rem 1.5rem;
+  border: var(--border-thick);
+  background-color: transparent;
+  font-family: 'Inter', sans-serif;
+  font-weight: 700;
+  text-transform: uppercase;
+  cursor: pointer;
+  transition: all 0.1s linear;
+}
+
+.brutal-btn:hover {
+  background-color: var(--text-primary);
+  color: var(--bg-primary);
+  transform: translate(4px, 4px); /* Sharp structural shift on hover */
+}
